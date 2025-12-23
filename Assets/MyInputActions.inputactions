@@ -1,0 +1,169 @@
+{
+    "name": "MyInputActions",
+    "maps": [
+        {
+            "name": "XRControl",
+            "id": "371e0814-5a1e-4165-ab0d-913601ad518b",
+            "actions": [
+                {
+                    "name": "joystickAction",
+                    "type": "Value",
+                    "id": "11272c5a-6e08-48e0-83e4-cdbf01564d01",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "triggerAction",
+                    "type": "Value",
+                    "id": "444b0838-0864-450f-bf32-e0b2cfa430c1",
+                    "expectedControlType": "Analog",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "nextJointButton",
+                    "type": "Button",
+                    "id": "4b1993b7-fd4f-4a3c-9d25-d451038fc102",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "prevJointButton",
+                    "type": "Button",
+                    "id": "0ea50755-aaed-4a8f-933e-9ff1d840bccb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "resetPoseButton",
+                    "type": "Button",
+                    "id": "59cecf38-5b64-47ef-a45b-927efec3524e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "658af896-7f7c-462a-bfce-495675fdee16",
+                    "path": "<XRController>{LeftHand}/joystick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "joystickAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "374bdc65-b301-46bf-ae15-a82d247d9726",
+                    "path": "<XRController>{RightHand}/joystick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "joystickAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "efde0a4c-b406-49f1-9c23-28562279f2a8",
+                    "path": "<XRController>{LeftHand}/triggerSlide",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "triggerAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e33aef75-c137-46d9-96c1-ee9687d7a7a9",
+                    "path": "<XRController>{RightHand}/triggerSlide",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "triggerAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b4746c9b-03e6-43cd-9292-88bc6001b903",
+                    "path": "<XRController>{LeftHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "nextJointButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "bd543cb7-8d33-458b-9349-76ed63baaabd",
+                    "path": "<XRController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "nextJointButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "aea3135a-a53d-4f9b-bc36-15f12e4900d1",
+                    "path": "<XRController>{LeftHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "prevJointButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0453c1f5-050e-48e4-b9d1-0d2983abf510",
+                    "path": "<XRController>{RightHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "prevJointButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "bda896ea-c6d1-41b6-b614-38d669242215",
+                    "path": "<XRController>{LeftHand}/gripButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "resetPoseButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d4b8d0d5-1417-4e2a-85c4-1d06645d13d7",
+                    "path": "<XRController>{RightHand}/gripButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "resetPoseButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
