@@ -9,6 +9,7 @@ using RosMessageTypes.Std;
 /// Responsável APENAS por calcular os valores das juntas (jointAngles) usando o Input VR,
 /// gerenciar o feedback visual e iniciar o Reset via ROS.
 /// </summary>
+/// 
 public class UR5JointTeleopVR : MonoBehaviour
 {
     // --- Feedback 3D ---
